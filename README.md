@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://luisron27.com"><img src="https://img.shields.io/badge/Portfolio-luisron27.com-0d1117?style=for-the-badge&logo=googlechrome&logoColor=36BCF7&labelColor=0d1117" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/luis-ron-9477a3259/"><img src="https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn" /></a>
-  <a href="mailto:luisron39@gmail.com"><img src="https://img.shields.io/badge/Email-Escribime-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email" /></a>
+  <a href="https://luisron27.com"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=googlechrome&logoColor=36BCF7" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/luis-ron/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:luisron39@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 <br/>
@@ -52,17 +52,6 @@
 
 <br/>
 
-<h2 align="center">📈 Actividad</h2>
-
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=LuisRon27&bg_color=0d1117&color=36bcf7&line=a855f7&point=ffffff&area=true&area_color=36bcf7&hide_border=true&radius=12&custom_title=Contribuciones%20recientes" width="95%" alt="Gráfico de actividad" />
-</p>
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=LuisRon27&show_icons=true&bg_color=0d1117&title_color=36bcf7&icon_color=a855f7&text_color=c9d1d9&hide_border=true&border_radius=12&count_private=true&locale=es" alt="Estadísticas de GitHub" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuisRon27&layout=compact&bg_color=0d1117&title_color=36bcf7&text_color=c9d1d9&hide_border=true&border_radius=12&locale=es" alt="Lenguajes más usados" />
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:10324a,50:0b1a2e,100:050a14&height=110&section=footer&text=Construyamos%20algo%20juntos&fontSize=20&fontColor=8fb3cc&fontAlignY=72" width="100%" alt="footer" />
+  <img src="./assets/footer.svg" width="100%" alt="¿Construimos algo juntos? luisron39@gmail.com" />
 </p>
