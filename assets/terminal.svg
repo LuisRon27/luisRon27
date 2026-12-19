@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="403" viewBox="0 0 900 403">
+  <defs>
+    <style>
+      text { font-family: 'Fira Code','JetBrains Mono',Consolas,'DejaVu Sans Mono',monospace; font-size: 16.5px; white-space: pre; }
+      @keyframes wipe { from { transform: translateX(0); } to { transform: translateX(900px); } }
+      @keyframes show { from { opacity: 0; } to { opacity: 1; } }
+      @keyframes blink { 50% { opacity: 0; } }
+      .last { animation: show .01s linear 11.29s both; }
+      .cur { animation: show .01s linear 11.29s both, blink 1s step-end 11.29s infinite; }
+      .c0{animation:wipe 1.02s steps(20) 0.85s both} .c1{animation:wipe 0.25s steps(6) 2.07s both} .c2{animation:wipe 2.58s steps(33) 2.67s both} .c3{animation:wipe 0.25s steps(6) 5.45s both} .c4{animation:wipe 0.25s steps(6) 5.90s both} .c5{animation:wipe 1.50s steps(24) 6.50s both} .c6{animation:wipe 0.25s steps(6) 8.20s both} .c7{animation:wipe 1.74s steps(26) 8.80s both} .c8{animation:wipe 0.25s steps(6) 10.74s both}
+    </style>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#36bcf7"/><stop offset="1" stop-color="#a855f7"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="898" height="401" rx="14" fill="#0d1117" stroke="url(#edge)" stroke-opacity="0.6" stroke-width="1.5"/>
+  <path d="M1 44 V15 a14 14 0 0 1 14 -14 H885 a14 14 0 0 1 14 14 V44 Z" fill="#161b22"/>
+  <line x1="1" y1="44" x2="899" y2="44" stroke="#30363d"/>
+  <circle cx="26" cy="22" r="7" fill="#ff5f56"/><circle cx="50" cy="22" r="7" fill="#ffbd2e"/><circle cx="74" cy="22" r="7" fill="#27c93f"/>
+  <text x="450.0" y="27" text-anchor="middle" fill="#8b949e" style="font-size:14px">luis@github — zsh</text>
+    <text xml:space="preserve" x="36" y="84"><tspan fill="#22c55e">luis@github</tspan><tspan fill="#8fb3cc">:~$ </tspan><tspan fill="#ffffff">whoami</tspan></text>
+  <rect class="c0" x="30" y="63" width="860" height="29" fill="#0d1117" transform="translate(900 0)"/>
+  <text xml:space="preserve" x="36" y="115"><tspan fill="#ffffff">Luis Ron</tspan><tspan fill="#8fb3cc"> — Full-Stack Developer &amp; Technical Lead</tspan></text>
+  <rect class="c1" x="30" y="94" width="860" height="29" fill="#0d1117" transform="translate(900 0)"/>
+  <text xml:space="preserve" x="36" y="146"><tspan fill="#22c55e">luis@github</tspan><tspan fill="#8fb3cc">:~$ </tspan><tspan fill="#ffffff">cat experiencia.log</tspan></text>
+  <rect class="c2" x="30" y="125" width="860" height="29" fill="#0d1117" transform="translate(900 0)"/>
+  <text xml:space="preserve" x="36" y="177"><tspan fill="#36bcf7">▸ </tspan><tspan fill="#ffffff">3+ años</tspan><tspan fill="#8fb3cc"> construyendo sistemas de gestión y APIs REST</tspan></text>
+  <rect class="c3" x="30" y="156" width="860" height="29" fill="#0d1117" transform="translate(900 0)"/>
+  <text xml:space="preserve" x="36" y="208"><tspan fill="#36bcf7">▸ </tspan><tspan fill="#ffffff">Tech Lead</tspan><tspan fill="#8fb3cc"> @ Instituto Oncológico Henry Moore</tspan></text>
+  <rect class="c4" x="30" y="187" width="860" height="29" fill="#0d1117" transform="translate(900 0)"/>
+  <text xml:space="preserve" x="36" y="239"><tspan fill="#22c55e">luis@github</tspan><tspan fill="#8fb3cc">:~$ </tspan><tspan fill="#ffffff">ls ./stack</tspan></text>
+  <rect class="c5" x="30" y="218" width="860" height="29" fill="#0d1117" transform="translate(900 0)"/>
+  <text xml:space="preserve" x="36" y="270"><tspan fill="#36bcf7">angular/  aspnet-core/  sql-server/  clean-architecture/  ai-agents/</tspan></text>
+  <rect class="c6" x="30" y="249" width="860" height="29" fill="#0d1117" transform="translate(900 0)"/>
+  <text xml:space="preserve" x="36" y="301"><tspan fill="#22c55e">luis@github</tspan><tspan fill="#8fb3cc">:~$ </tspan><tspan fill="#ffffff">echo $MISION</tspan></text>
+  <rect class="c7" x="30" y="280" width="860" height="29" fill="#0d1117" transform="translate(900 0)"/>
+  <text xml:space="preserve" x="36" y="332"><tspan fill="#c4b5fd">&quot;Software escalable que mejora procesos reales.&quot;</tspan></text>
+  <rect class="c8" x="30" y="311" width="860" height="29" fill="#0d1117" transform="translate(900 0)"/>
+  <text xml:space="preserve" class="last" x="36" y="363"><tspan fill="#22c55e">luis@github</tspan><tspan fill="#8fb3cc">:~$ </tspan></text>
+  <rect class="last cur" x="168" y="345" width="11" height="22" fill="#36bcf7"/>
+</svg>
